@@ -11,7 +11,11 @@ I have a program working with a simple pushbutton which takes 1 picture when tri
 **Future State:**
 I need the camera to be activated by a PIR sensor (no motion detection on the camera for now) threshold at close range.  For a first pass, this will be still images only.  Once I know that works well, I will try to get video working.  What would be good is if the camera, upon detecting movement, takes a 5 second video, checks whether there is still movement after 5 sec and if so, continues to record to the same file.  It will keep on doing this until a timeout is reached (to prevent erroneous readings causing it to record forever and exhaust storage.
 
-**Gaps:**
+**Gaps (1 = small, 10 = large):**
+* Need the camera to reset after taking a picture, to be ready to accept another push of the button/activation of the PIR threshold (2)
+* Need to have it working reliably with PIR (5)
+* Need to configure the Pi with a script which stops it booting the GUI and insted runs this Python program.  I have seen how to do that on the internet somewhere... (5)
+
 
 **Future Additions/Developments:**
 1. Once the fundamentals work reliably, I want this to be battery and/or solar powered.  Some intelligence needs to built in to notify the owner before the available power diminishes completely so that the owner is aware the trap is no longer running.  This could be done through power management hardware and code, or a simpler method could be that the device 'checks-in' every 24 hrs with some sort of notification.  For this to work, it needs some sort of wireless connectivity.
