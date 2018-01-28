@@ -16,7 +16,6 @@ I need the camera to be activated by a PIR sensor (no motion detection on the ca
 * Need to have it working reliably with PIR (5)
 * Need to configure the Pi with a script which stops it booting the GUI and insted runs this Python program.  I have seen how to do that on the internet somewhere... (5)
 
-
 **Future Additions/Developments:**
 1. Once the fundamentals work reliably, I want this to be battery and/or solar powered.  Some intelligence needs to built in to notify the owner before the available power diminishes completely so that the owner is aware the trap is no longer running.  This could be done through power management hardware and code, or a simpler method could be that the device 'checks-in' every 24 hrs with some sort of notification.  For this to work, it needs some sort of wireless connectivity.
 2.Wifi connectivity.  There are various 'how-tos' online describing how you can get a RPi to send you short notifications via Twitter.  This could be used to send capture metatdata to the owner of the device, as well as power management data.  There is also the future possibility of having the camera trap functioning as a webcam server so that a live feed can be streamed from it, although this is probably pretty power hungry.
